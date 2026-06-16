@@ -11,7 +11,7 @@ import SwiftUI
 struct movie_checkerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
         }
     }
 }
