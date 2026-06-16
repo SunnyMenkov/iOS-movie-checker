@@ -2,8 +2,8 @@ import SwiftUI
 
 struct SettingsView: View {
 
-    @State private var darkMode = false
-
+    @AppStorage("isDarkMode") private var isDarkMode = false
+    
     var body: some View {
 
         Form {
@@ -12,7 +12,7 @@ struct SettingsView: View {
 
                 Toggle(
                     "Dark Mode",
-                    isOn: $darkMode
+                    isOn: $isDarkMode
                 )
             }
 

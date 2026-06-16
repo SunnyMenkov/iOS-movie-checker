@@ -11,6 +11,7 @@ import FirebaseCore
 @main
 struct MovieExplorerApp: App {
 
+    @AppStorage("isDarkMode") private var isDarkMode = false
     @StateObject private var favoritesVM = FavoritesViewModel()
 
     init() {
@@ -21,6 +22,7 @@ struct MovieExplorerApp: App {
         WindowGroup {
             MainTabView()
                 .environmentObject(favoritesVM)
+                .preferredColorScheme(isDarkMode ? .dark : .light)
         }
     }
 }
