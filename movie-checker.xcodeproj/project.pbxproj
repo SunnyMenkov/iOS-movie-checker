@@ -7,6 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		118041DC2FE1B0CF00ECC349 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 118041DB2FE1B0CF00ECC349 /* GoogleService-Info.plist */; };
+		118041E02FE1B17200ECC349 /* AnalyticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118041DF2FE1B17200ECC349 /* AnalyticsService.swift */; };
+		1184C15E2FE1B7BA003261C5 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 1184C15D2FE1B7BA003261C5 /* FirebaseAnalytics */; };
+		11E808C82FE1A29E0030CD27 /* MovieDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E808C72FE1A29E0030CD27 /* MovieDetailsView.swift */; };
+		11E808CA2FE1A3D50030CD27 /* FavoritesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E808C92FE1A3D50030CD27 /* FavoritesViewModel.swift */; };
+		11E808CD2FE1AA4A0030CD27 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E808CC2FE1AA4A0030CD27 /* SearchViewModel.swift */; };
 		11EBECFD2FE183C00009A8D4 /* movie_checkerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EBECFC2FE183C00009A8D4 /* movie_checkerApp.swift */; };
 		11EBECFF2FE183C00009A8D4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EBECFE2FE183C00009A8D4 /* ContentView.swift */; };
 		11EBED012FE183C20009A8D4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 11EBED002FE183C20009A8D4 /* Assets.xcassets */; };
@@ -25,6 +31,11 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		118041DB2FE1B0CF00ECC349 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		118041DF2FE1B17200ECC349 /* AnalyticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsService.swift; sourceTree = "<group>"; };
+		11E808C72FE1A29E0030CD27 /* MovieDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailsView.swift; sourceTree = "<group>"; };
+		11E808C92FE1A3D50030CD27 /* FavoritesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewModel.swift; sourceTree = "<group>"; };
+		11E808CC2FE1AA4A0030CD27 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
 		11EBECF92FE183C00009A8D4 /* movie-checker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "movie-checker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		11EBECFC2FE183C00009A8D4 /* movie_checkerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = movie_checkerApp.swift; sourceTree = "<group>"; };
 		11EBECFE2FE183C00009A8D4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -48,12 +59,38 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1184C15E2FE1B7BA003261C5 /* FirebaseAnalytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		11E808C52FE1A2550030CD27 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				11E808C62FE1A2860030CD27 /* Details */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		11E808C62FE1A2860030CD27 /* Details */ = {
+			isa = PBXGroup;
+			children = (
+				11E808C72FE1A29E0030CD27 /* MovieDetailsView.swift */,
+			);
+			path = Details;
+			sourceTree = "<group>";
+		};
+		11E808CB2FE1A3F50030CD27 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				11E808C92FE1A3D50030CD27 /* FavoritesViewModel.swift */,
+				11E808CC2FE1AA4A0030CD27 /* SearchViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
 		11EBECF02FE183C00009A8D4 = {
 			isa = PBXGroup;
 			children = (
@@ -74,16 +111,19 @@
 			isa = PBXGroup;
 			children = (
 				11EBED0A2FE185D50009A8D4 /* MainTabView.swift */,
+				11E808C52FE1A2550030CD27 /* Views */,
 				11EBED0E2FE186060009A8D4 /* SearchView.swift */,
 				11EBED102FE186B10009A8D4 /* FavoritesView.swift */,
 				11EBED192FE18B810009A8D4 /* Services */,
 				11EBED122FE186CF0009A8D4 /* SettingsView.swift */,
 				11EBED0C2FE185F60009A8D4 /* HomeView.swift */,
+				11E808CB2FE1A3F50030CD27 /* ViewModels */,
 				11EBED142FE18B280009A8D4 /* Models */,
 				11EBECFC2FE183C00009A8D4 /* movie_checkerApp.swift */,
 				11EBED1E2FE18E5C0009A8D4 /* Components */,
 				11EBECFE2FE183C00009A8D4 /* ContentView.swift */,
 				11EBED212FE1943D0009A8D4 /* Secrets.swift */,
+				118041DB2FE1B0CF00ECC349 /* GoogleService-Info.plist */,
 				11EBED002FE183C20009A8D4 /* Assets.xcassets */,
 				11EBED022FE183C20009A8D4 /* Preview Content */,
 			);
@@ -112,6 +152,7 @@
 			children = (
 				11EBED1A2FE18BA70009A8D4 /* MovieService.swift */,
 				11EBED1C2FE18E3D0009A8D4 /* ViewModel.swift */,
+				118041DF2FE1B17200ECC349 /* AnalyticsService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -140,6 +181,9 @@
 			dependencies = (
 			);
 			name = "movie-checker";
+			packageProductDependencies = (
+				1184C15D2FE1B7BA003261C5 /* FirebaseAnalytics */,
+			);
 			productName = "movie-checker";
 			productReference = 11EBECF92FE183C00009A8D4 /* movie-checker.app */;
 			productType = "com.apple.product-type.application";
@@ -168,6 +212,9 @@
 				Base,
 			);
 			mainGroup = 11EBECF02FE183C00009A8D4;
+			packageReferences = (
+				1184C15C2FE1B7BA003261C5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 11EBECFA2FE183C00009A8D4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -184,6 +231,7 @@
 			files = (
 				11EBED042FE183C20009A8D4 /* Preview Assets.xcassets in Resources */,
 				11EBED012FE183C20009A8D4 /* Assets.xcassets in Resources */,
+				118041DC2FE1B0CF00ECC349 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -194,7 +242,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				11E808CA2FE1A3D50030CD27 /* FavoritesViewModel.swift in Sources */,
 				11EBED132FE186CF0009A8D4 /* SettingsView.swift in Sources */,
+				118041E02FE1B17200ECC349 /* AnalyticsService.swift in Sources */,
+				11E808CD2FE1AA4A0030CD27 /* SearchViewModel.swift in Sources */,
 				11EBED0F2FE186060009A8D4 /* SearchView.swift in Sources */,
 				11EBECFF2FE183C00009A8D4 /* ContentView.swift in Sources */,
 				11EBED1D2FE18E3D0009A8D4 /* ViewModel.swift in Sources */,
@@ -202,6 +253,7 @@
 				11EBED1B2FE18BA70009A8D4 /* MovieService.swift in Sources */,
 				11EBED0D2FE185F60009A8D4 /* HomeView.swift in Sources */,
 				11EBECFD2FE183C00009A8D4 /* movie_checkerApp.swift in Sources */,
+				11E808C82FE1A29E0030CD27 /* MovieDetailsView.swift in Sources */,
 				11EBED202FE18E890009A8D4 /* MovieCard.swift in Sources */,
 				11EBED182FE18B720009A8D4 /* MovieResponse.swift in Sources */,
 				11EBED162FE18B500009A8D4 /* Movie.swift in Sources */,
@@ -352,6 +404,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				NEW_SETTING = "";
 				PRODUCT_BUNDLE_IDENTIFIER = "hse.movie-checker";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -380,6 +433,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				NEW_SETTING = "";
 				PRODUCT_BUNDLE_IDENTIFIER = "hse.movie-checker";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -410,6 +464,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1184C15C2FE1B7BA003261C5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 10.29.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1184C15D2FE1B7BA003261C5 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1184C15C2FE1B7BA003261C5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 11EBECF12FE183C00009A8D4 /* Project object */;
 }

@@ -6,12 +6,21 @@
 //
 
 import SwiftUI
+import FirebaseCore
 
 @main
-struct movie_checkerApp: App {
+struct MovieExplorerApp: App {
+
+    @StateObject private var favoritesVM = FavoritesViewModel()
+
+    init() {
+        FirebaseApp.configure()
+    }
+
     var body: some Scene {
         WindowGroup {
             MainTabView()
+                .environmentObject(favoritesVM)
         }
     }
 }

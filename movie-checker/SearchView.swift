@@ -2,26 +2,49 @@ import SwiftUI
 
 struct SearchView: View {
 
-    @State private var searchText = ""
+    @StateObject private var viewModel = SearchViewModel()
 
     var body: some View {
 
-        VStack {
+        NavigationStack {
 
-            Text("Search Movies")
-                .font(.title)
+            Group {
 
-            TextField(
-                "Movie name",
-                text: $searchText
-            )
-            .textFieldStyle(.roundedBorder)
-            .padding()
+                if viewModel.isLoading {
+
+                    ProgressView()
+
+                } else if viewModel.movies.isEmpty {
+
+                    VStack {
+                        Image(systemName: "magnifyingglass")
+                            .font(.system(size: 60))
+                            .foregroundStyle(.secondary)
+
+                        Text("Search movies")
+                            .foregroundStyle(.secondary)
+                    }
+
+                } else {
+
+                    List(viewModel.movies) { movie in
+
+                        NavigationLink {
+
+                            MovieDetailsView(movie: movie)
+
+                        } label: {
+
+                            MovieCard(movie: movie)
+                        }
+                    }
+                }
+            }
+            .navigationTitle("Search")
+            .searchable(text: Binding(
+                get: { viewModel.query },
+                set: { viewModel.onQueryChange($0) }
+            ))
         }
-        .navigationTitle("Search")
     }
-}
-
-#Preview {
-    SearchView()
 }
